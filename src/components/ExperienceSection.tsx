@@ -13,6 +13,22 @@ interface Experience {
 
 const experiences: Experience[] = [
   {
+    title: "Data Analyst",
+    organization: "Arizona State University",
+    location: "Tempe, AZ",
+    period: "Apr 2026 – Present",
+    description: "Building enrollment projection models, Redshift analyses, ETL pipelines and leadership dashboards for deans, academic units and the Office of the Provost.",
+    highlights: [
+      "Developed and backtested a cohort-based headcount projection model in SQL and Alteryx for about 60,000 undergraduates across 17 colleges, cutting average error from 7.3% to 4.6%",
+      "Delivered 30+ analyses using complex Amazon Redshift SQL, covering headcount by major/minor and retention trends",
+      "Consolidated three legacy reports into a scheduled SQL/Alteryx ETL pipeline, cutting outputs by 89% (9 Excel files to 1) and saving 1–3 hours per cycle",
+      "Built two self-service Tableau dashboards for enrollment and retention KPIs, cutting ad hoc requests by about 15%",
+      "Added automated integrity checks across four recurring reports and optimized SQL runtime by 57% (7 to 3 minutes)",
+      "Presented college course-enrollment projections at ASU's Data Conference 2026",
+    ],
+    icon: Briefcase,
+  },
+  {
     title: "Data Analyst Intern",
     organization: "PricewaterhouseCoopers LLP (PwC)",
     location: "India",
@@ -27,15 +43,15 @@ const experiences: Experience[] = [
     icon: Building2,
   },
   {
-    title: "Futures Center Peer (Student Worker)",
+    title: "Futures Center Analyst",
     organization: "Futures Center — The College of Liberal Arts & Sciences (ASU)",
     location: "Tempe, AZ",
-    period: "Sep 2025 – Present",
+    period: "Sep 2025 – Mar 2026",
     description: "Analyzing graduate outcomes data to inform advising strategies through data-driven insights and statistical analysis.",
     highlights: [
-      "Analyzing datasets on 1000+ ASU graduates to identify post-graduation outcomes (employment, grad school, internships)",
-      "Conducting EDA with Python to detect trends/correlations that inform advising strategies",
-      "Delivering visualized reports/dashboards (Seaborn, Matplotlib) to managers to enhance decision-making efficiency",
+      "Analyzed 1,000+ graduate outcome records in Python (Pandas) to surface trends by major and cohort",
+      "Projected incoming pre-health and pre-law student counts across 2 terms with a probability matrix and logistic regression, landing within 3% of actual counts",
+      "Designed interactive Power BI dashboards giving 5+ Futures Center staff self-service access to enrollment-planning data",
     ],
     icon: TrendingUp,
   },

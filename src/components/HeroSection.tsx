@@ -20,17 +20,17 @@ const HeroSection = () => {
           className="order-2 lg:order-1"
         >
           <p className="text-accent font-medium mb-3 tracking-wide text-sm uppercase">
-            Data Science Student
+            Data Analyst · Data Scientist · Data Engineer
           </p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
             Hi, I'm <span className="text-gradient">Aditya Bohra</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed max-w-xl">
-            I'm an undergraduate student at <span className="text-foreground font-medium">Arizona State University</span> majoring in Data Science with a minor in Economics. I'm passionate about using data-driven insights, statistical modeling, and machine learning to solve real-world problems at the intersection of technology, finance, and decision-making.
+            I'm a fourth-year <span className="text-foreground font-medium">Arizona State University</span> student majoring in Data Science with a minor in Economics (GPA 3.94/4.00, graduating May 2027). I currently work as a Data Analyst at ASU and previously interned at PwC, building SQL/ETL pipelines, dashboards, forecasting models and AI systems. What I enjoy most is evaluating models properly — not just accuracy, but whether the decision they drive is safe and useful in the real world.
           </p>
           
           {/* Social Links */}
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
             {socialLinks.map(({ icon: Icon, href, label }) => (
               <a
                 key={label}

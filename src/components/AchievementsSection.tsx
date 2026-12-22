@@ -13,12 +13,12 @@ const achievements: Achievement[] = [
   {
     title: "Dean's List with Distinction",
     organization: "Arizona State University",
-    year: "2023 – 2025",
-    description: "Fall '23, Spring '24, Fall '24, Spring '25, Fall '25 — Maintained 3.90 GPA in Data Science program.",
+    year: "2023 – 2026",
+    description: "Dean's List for 6 consecutive semesters; B.S. Data Science, minor in Economics, GPA 3.94/4.00, graduating May 2027.",
     icon: GraduationCap,
   },
   {
-    title: "NAMU Scholarship Recipient",
+    title: "New American University Scholarship",
     organization: "Arizona State University",
     year: "2023",
     description: "Awarded merit-based scholarship for academic excellence and demonstrated potential in data science.",

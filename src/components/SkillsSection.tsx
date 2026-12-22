@@ -6,30 +6,12 @@ interface SkillCategory {
 }
 
 const skillCategories: SkillCategory[] = [
-  {
-    title: "Programming Languages",
-    skills: ["Python", "R", "SQL", "Java", "C", "C++", "MATLAB"],
-  },
-  {
-    title: "Data Science & Analytics",
-    skills: ["Pandas", "NumPy", "Scikit-learn", "Seaborn", "Matplotlib", "Tableau", "Alteryx", "MS Access", "statsmodels"],
-  },
-  {
-    title: "AI & Machine Learning",
-    skills: ["PyTorch", "TensorFlow", "Transformers (Hugging Face)", "LSTM", "NLP", "Deep Learning"],
-  },
-  {
-    title: "Finance & BI Tools",
-    skills: ["yfinance", "Quandl", "Excel (Advanced)", "Tableau", "Power BI", "statsmodels"],
-  },
-  {
-    title: "Developer Tools",
-    skills: ["Git", "Jupyter", "VS Code", "Salesforce", "Firebase", "Google Workspace", "Microsoft 365", "Google Collab"],
-  },
-  {
-    title: "Soft Skills",
-    skills: ["Leadership", "Communication", "Teamwork", "Problem-Solving", "Punctuality", "Work Ethic"],
-  },
+  { title: "Programming", skills: ["Python (5 yrs)", "SQL (4 yrs)", "R", "Java", "C", "C++", "MATLAB", "TypeScript", "Git"] },
+  { title: "Data Engineering & Cloud", skills: ["ETL Pipelines", "Amazon Redshift", "AWS S3", "AWS Glue", "AWS Athena", "Snowflake", "Azure SQL", "T-SQL", "Hadoop", "Hive", "Spark", "PySpark", "Alteryx", "REST APIs", "Data Warehousing", "Data Validation"] },
+  { title: "Machine Learning & AI", skills: ["Scikit-learn", "XGBoost", "LightGBM", "TensorFlow", "PyTorch", "Transformers (Hugging Face)", "LSTM", "NLP", "Deep Learning", "LLM Evaluation", "Feature Engineering", "Model Evaluation"] },
+  { title: "Statistics & Forecasting", skills: ["Regression", "Classification", "Time-Series Forecasting", "ARMA", "Econometrics", "Probability Modeling", "Monte Carlo Simulation", "A/B Testing", "Hypothesis Testing", "statsmodels"] },
+  { title: "Analytics & BI", skills: ["Tableau (3 yrs)", "Power BI (3 yrs)", "Excel (Advanced)", "Power Query", "PivotTables", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Streamlit", "Google Analytics", "Adobe Analytics", "Domo"] },
+  { title: "Developer & Product Tools", skills: ["FastAPI", "LangChain", "Next.js", "React", "MediaPipe", "Jupyter", "VS Code", "Firebase", "Salesforce", "Google Workspace", "Microsoft 365"] },
 ];
 
 const SkillsSection = () => {
@@ -46,7 +28,7 @@ const SkillsSection = () => {
           Skills & Expertise
         </h2>
         <p className="text-muted-foreground max-w-2xl">
-          Technical proficiencies spanning data science, machine learning, financial analytics, and full-stack development.
+          Data engineering, analytics, machine learning, forecasting, BI and AI product development.
         </p>
       </motion.div>
 

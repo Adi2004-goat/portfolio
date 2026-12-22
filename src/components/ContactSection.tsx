@@ -36,8 +36,7 @@ const ContactSection = () => {
             Let's Connect
           </h2>
           <p className="text-lg text-muted-foreground mb-10 max-w-xl mx-auto">
-            Open to internship opportunities, research collaborations, and conversations about 
-            data science, analytics, and fintech. Let's build something impactful together.
+            Open to Data Scientist, Data Analyst and Data Engineer roles starting June 2027 after graduating from ASU in May 2027, plus research collaborations and conversations about analytics, ML and fintech.
           </p>
         </motion.div>
 

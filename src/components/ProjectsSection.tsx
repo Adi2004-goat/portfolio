@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, ExternalLink, LineChart, Shield, Building, Bot, Activity } from "lucide-react";
+import { Github, ExternalLink, LineChart, Shield, Building, Bot, Activity, Trophy } from "lucide-react";
 
 interface Project {
   title: string;
@@ -11,39 +11,17 @@ interface Project {
 }
 
 const projects: Project[] = [
-  {
-    title: "Stock Price Predictor System",
-    description: "Collected & cleaned 5 NIFTY 50 stock datasets (2000–2025); integrated yfinance API for real-time updates. Engineered technical indicators (SMA 50, EMA 50, MACD, RSI) and implemented Linear Regression, Random Forest, and LSTM models achieving 92% accuracy. Built an interactive Streamlit dashboard with prediction graphs/tables.",
-    techStack: ["Python", "Pandas", "TensorFlow", "LSTM", "Streamlit", "yfinance"],
-    githubUrl: "https://github.com/Adi2004-goat/Stock-Price-Predictor-",
-    icon: LineChart,
-  },
-  {
-    title: "Credit Risk & Fraud Detection System",
-    description: "Cleaned & analyzed the German Credit Risk dataset (1,000+ records); performed EDA to identify borrower risk patterns. Implemented Logistic Regression and XGBoost achieving AUC > 0.93. Built comparison reports (Seaborn/Matplotlib) to demonstrate AI-driven risk management insights.",
-    techStack: ["Python", "Scikit-learn", "XGBoost", "Seaborn", "Matplotlib"],
-    icon: Shield,
-  },
-  {
-    title: "Savills – DataFest'25 Office Leasing Analysis",
-    description: "Partnered with Savills to analyze U.S. tech leasing trends and identify emerging, high-potential office markets. Processed data with KNN imputation, enriched with U.S. Census and labor market data. Built interactive Power BI dashboards showcasing cost trends, market shifts, and predictive insights.",
-    techStack: ["Python", "Pandas", "NumPy", "Matplotlib", "Power BI"],
-    icon: Building,
-  },
-  {
-    title: "KAIRO – AI Red-Teaming Platform",
-    description: "Built an automated platform to test and identify security weaknesses in agentic AI systems. Developed scalable modules for attack crafting, orchestration, and result aggregation connected to OpenAI, Anthropic, and Gemini models. Generated clear vulnerability reports with recommended fixes.",
-    techStack: ["Python", "FastAPI", "LangChain", "OpenAI API", "Gemini"],
-    githubUrl: "https://github.com/Adi2004-goat/Kairo",
-    icon: Bot,
-  },
-  {
-    title: "ReForm – Real-Time AI Physiotherapy Assistant",
-    description: "Built a real-time AI physiotherapy assistant using Next.js, React, and TypeScript. Integrated MediaPipe pose detection to extract body landmarks and analyze exercise posture from live webcam input. Implemented vector-based joint angle computation and movement-state logic with interactive analytics dashboards.",
-    techStack: ["Next.js", "React", "TypeScript", "MediaPipe", "Recharts", "Zustand"],
-    githubUrl: "https://github.com/Adi2004-goat/Reform",
-    icon: Activity,
-  },
+  { title: "Countersign — AI Vendor-Payment Fraud Prevention", description: "Built at Cal Hacks 13.0 with Aayush Swami, Rafid Tawsif and Tanzid Noor Azad. Countersign blocks invoice/business-email-compromise scams by holding payments to new bank accounts, verifying suppliers through a trusted phone number, and releasing funds only after checks pass. Across 200 scam attempts it sent $0 to scammers vs $471,512 for a regular AI agent, while normal invoices were paid automatically.", techStack: ["Claude", "Apify", "Cartesia", "Twilio", "Capital One Nessie", "AI Agents"], icon: Shield },
+  { title: "Lottery Ticket Hypothesis — Neural Network Pruning", description: "Repeatedly pruned the 20% least-important connections of a handwritten-digit neural network, resetting survivors to their original initialization and retraining. Deleted 97.7% of the network while retaining 97.4% accuracy; at one point the trimmed model beat the full model, 98.3% vs 97.2%. Also ran random-start/random-connection controls and tested removing 90% of a pretrained ResNet-18.", techStack: ["Neural Networks", "Model Pruning", "ResNet-18", "Deep Learning", "Model Evaluation"], icon: Bot },
+  { title: "U.S. Inflation Forecasting (1990–2025)", description: "Forecast 1- and 3-month-ahead U.S. inflation on 35 years of monthly data, backtested month-by-month over 26 years using only data available at the time, across 2008, COVID-19 and the 2021–23 surge. ARMA produced 16–32% smaller errors than a naive benchmark; Random Forest was no better than ARMA.", techStack: ["ARMA", "Time Series", "Random Forest", "Backtesting", "Econometrics"], icon: LineChart },
+  { title: "FIFA World Cup 2026 Probability Forecasting Engine", description: "Engineered Elo, team-form, player-quality, attack, defense and match-context features and evaluated six ML models with time-based validation, selecting calibrated LightGBM at 65% accuracy and 0.78 log loss. Corrected neutral-site bias and ran 100,000 Monte Carlo simulations for advancement and title probabilities.", techStack: ["Python", "LightGBM", "Scikit-learn", "Monte Carlo Simulation"], icon: Trophy },
+  { title: "KAIRO — Automated AI Red-Teaming", description: "Built an automated evaluation pipeline that generates adversarial prompts and runs tests in parallel against AI agents using OpenAI, Anthropic, Gemini and webhook integrations. Combined automated validators and LLM judges, then generated structured vulnerability reports with recommended fixes.", techStack: ["Python", "FastAPI", "LangChain", "OpenAI API", "Gemini", "LLM Evaluation"], githubUrl: "https://github.com/Adi2004-goat/Kairo", icon: Bot },
+  { title: "ReForm — Real-Time AI Physiotherapy Assistant", description: "Built with Adwait More at Hacklytics 2026. A real-time AI physiotherapy assistant using MediaPipe pose detection to extract body landmarks and analyze exercise posture from live webcam input, with vector-based joint-angle computation, movement-state logic and interactive analytics dashboards.", techStack: ["Next.js", "React", "TypeScript", "MediaPipe", "Recharts", "Zustand"], githubUrl: "https://github.com/Adi2004-goat/Reform", icon: Activity },
+  { title: "German Credit Risk Analysis", description: "Prepared 1,000 loan-applicant records in R/tidyverse, addressing 577 missing account-status values and cleaning categorical fields. Evaluated a credit-risk baseline on a 30% test set, uncovered a high-risk borrower detection gap from majority-class bias, and translated it into threshold-tuning and class-weighting recommendations.", techStack: ["R", "tidyverse", "ggplot2", "Credit Risk", "EDA"], icon: Shield },
+  { title: "Bitcoin Crash-Risk Detection Using Market Sentiment", description: "Built a market-risk pipeline combining 2,497 daily Bitcoin observations (2019–2026) with the Crypto Fear & Greed Index, engineering lagged returns, rolling volatility, volume, moving-average, sentiment-momentum and market-regime features. Logistic Regression reached 0.663 ROC-AUC and 55% recall, detecting 6 of 11 test-period crashes over 5%.", techStack: ["Python", "Pandas", "Scikit-learn", "XGBoost", "REST APIs"], icon: LineChart },
+  { title: "NIFTY 50 Stock Price Forecasting System", description: "Developed an LSTM time-series forecasting pipeline for five NIFTY 50 stocks using Yahoo Finance data and SMA-50, EMA-50, MACD and RSI features. Evaluated with MAPE/RMSE (1.23%–12.21% MAPE across five equities) and built a Streamlit dashboard comparing predicted and actual prices.", techStack: ["Python", "TensorFlow", "LSTM", "Pandas", "yfinance", "Streamlit"], githubUrl: "https://github.com/Adi2004-goat/Stock-Price-Predictor-", icon: LineChart },
+  { title: "Savills — DataFest'25 Office Leasing Analysis", description: "Partnered with Savills to analyze U.S. tech leasing trends and identify emerging office markets. Processed data with KNN imputation, enriched it with U.S. Census and labor-market data, and built interactive Power BI dashboards on cost trends, market shifts and predictive insights.", techStack: ["Python", "Pandas", "NumPy", "Matplotlib", "Power BI"], icon: Building },
+  { title: "Netflix Sales Data Analysis", description: "Class project analyzing Netflix sales data in R, using exploratory analysis and visualization to surface patterns in the data.", techStack: ["R", "EDA", "Data Visualization"], icon: Activity },
 ];
 
 const ProjectsSection = () => {
@@ -57,10 +35,10 @@ const ProjectsSection = () => {
         className="mb-12"
       >
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-          Featured Projects
+          Projects
         </h2>
         <p className="text-muted-foreground max-w-2xl">
-          Real-world applications showcasing financial analytics, machine learning, AI security, and data-driven decision making.
+          AI safety, fraud prevention, forecasting, credit risk, sports analytics, computer vision and financial modelling — evaluated on whether the decision they drive is safe and useful.
         </p>
       </motion.div>
 
